@@ -57,9 +57,12 @@ Check changes at both desktop and phone widths.
 - Put changes on a branch, push it, and open a pull request into `main` with
   `gh pr create`. Don't leave the user to open it by hand. Share the PR link; the user
   reviews and merges it.
-- Pushing to `prod` publishes the live site through GitHub Pages. Keep `main` and
-  `prod` in sync.
-- Don't push to `prod` without the user's explicit go-ahead.
+- GitHub Pages publishes the live site from `main`, so merging a pull request makes it
+  live. There is no separate staging or production branch.
+- Never push directly to `main` or merge a pull request without the user's explicit
+  go-ahead.
+- After a merge, check that the Pages build succeeded and the change shows on the live
+  site. Pages are cached for about 10 minutes.
 - GitHub Pages builds the site itself, using an older Jekyll than the local one.
 
 ## Quirks

@@ -31,4 +31,4 @@ To collaborate on this repo, follow these steps:
 
 8. When you add a new Tailwindcss style not already used in the repo, you'll need to run: `npm run build:css` to pull that new style into the project
 
-9. Code pushed to prod is automatically deployed to thurmonteducation.com via GithubPages. Make sure to keep the main and prod branches up to date
+9. Make changes on a branch and open a pull request into main. Merging it automatically deploys to thurmonteducation.com via Github Pages
