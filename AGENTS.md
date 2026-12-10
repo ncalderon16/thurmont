@@ -54,8 +54,11 @@ Check changes at both desktop and phone widths.
 
 ## Publishing
 
-- Work happens on `main`. Pushing to `prod` publishes the live site through GitHub
-  Pages. Keep the two branches in sync.
+- Put changes on a branch, push it, and open a pull request into `main` with
+  `gh pr create`. Don't leave the user to open it by hand. Share the PR link; the user
+  reviews and merges it.
+- Pushing to `prod` publishes the live site through GitHub Pages. Keep `main` and
+  `prod` in sync.
 - Don't push to `prod` without the user's explicit go-ahead.
 - GitHub Pages builds the site itself, using an older Jekyll than the local one.
 
