@@ -27,3 +27,13 @@ description: >- # this means to ignore newlines until "baseurl:"
 baseurl: ""
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
 
+# Files that should not be published on the website.
+# GitHub Pages runs an older Jekyll where this list REPLACES the built-in
+# defaults, so keep node_modules, vendor and the Gemfiles listed here.
+exclude:
+  - AGENTS.md
+  - CLAUDE.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor

@@ -30,7 +30,7 @@
 
               <!-- Author/Affiliation -->
               <div class="relative mt-auto flex flex-col gap-y-1 text-sm">
-                <p class="font-semibold text-gray-900" x-text="article.author"></p>
+                <p x-show="article.author" class="font-semibold text-gray-900" x-text="article.author"></p>
                 <p class="text-gray-600" x-text="article.affiliation"></p>
               </div>
             </a>
