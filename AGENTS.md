@@ -35,6 +35,8 @@ interactivity.
 - `_includes/` - header, footer, meta tags, analytics, article grid.
   `header-old.html` is not used by the layout.
 - `_data/articles.json` - articles on Resources. Leave `author` as `""` if unknown.
+  The author and affiliation sit at the bottom of each card so that affiliations line up
+  across a row, even when a card has no author. Keep that alignment.
 - The partner list is inline in `pages/resources.html`.
 - Navigation links are listed twice in `_includes/header.html` (desktop and mobile).
 
