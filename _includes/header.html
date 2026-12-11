@@ -1,9 +1,9 @@
-<nav class="bg-gray-800 sticky top-0 z-50 shadow-md">
+<nav class="bg-plum-900 sticky top-0 z-50 shadow-md">
     <div class="px-4 lg:px-12">
         <div class="relative flex h-16 lg:h-20 items-center justify-between">
             <!-- Mobile Menu Button -->
             <button @click="open = !open" type="button"
-                    :class="open ? 'bg-gray-700 text-white' : 'text-gray-400'"
+                    :class="open ? 'bg-plum-800 text-white' : 'text-gray-400'"
                     class="lg:hidden inline-flex items-center justify-center rounded-md p-2 focus:ring-2 focus:ring-white focus:outline-none focus:ring-inset">
                 <span class="sr-only">Open main menu</span>
                 <svg class="h-6 w-6" :class="{ 'hidden': open, 'block': !open }" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-label="Menu Icon">
@@ -17,7 +17,7 @@
             <!-- Brand Name -->
             <a href="/" class="flex-grow text-center lg:text-left" title="Thurmont Education home">
                 <h1 class="text-2xl sm:text-3xl md:text-4xl sm:mr-0 font-semibold text-gray-200 tracking-wide whitespace-nowrap">
-                    <span class="text-green-500">Thurmont</span> Education
+                    <span class="text-gold">Thurmont</span> Education
                 </h1>
             </a>
 
@@ -25,7 +25,7 @@
             <div class="hidden lg:flex flex-grow justify-end lg:gap-6">
                 <template x-for="page in ['Services', 'Resources', 'Events', 'Home']" :key="page">
                     <a :href="'/' + (page === 'Home' ? '' : page.toLowerCase())"
-                       class="text-2xl text-gray-300 hover:text-white hover:bg-gray-700 px-4 py-2 rounded-md transition focus:text-white focus:bg-gray-700 active:text-white active:bg-gray-700"
+                       class="text-2xl text-gray-300 hover:text-white hover:bg-plum-800 px-4 py-2 rounded-md transition focus:text-white focus:bg-plum-800 active:text-white active:bg-plum-800"
                        title="Thurmont Education {{ page.title }}">
                         <span x-text="page"></span>
                     </a>
@@ -38,7 +38,7 @@
     <div x-show="open" class="lg:hidden px-2 pt-2 pb-3 space-y-1">
         <template x-for="page in ['Services', 'Resources', 'Events', 'Home']" :key="page">
             <a :href="'/' + (page === 'Home' ? '' : page.toLowerCase())"
-               class="block rounded-md px-3 py-1 md:py-2 text-lg md:text-xl font-medium text-gray-300 hover:bg-gray-700 hover:text-white visited:text-white"
+               class="block rounded-md px-3 py-1 md:py-2 text-lg md:text-xl font-medium text-gray-300 hover:bg-plum-800 hover:text-white visited:text-white"
                title="Thurmont Education {{ page.title }}">
                 <span x-text="page"></span>
             </a>
