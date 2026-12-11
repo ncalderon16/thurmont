@@ -29,6 +29,9 @@ what is already public on the site or purely technical. Leave out one-off task d
 Jekyll site, styled with Tailwind 3 and daisyUI, with Alpine.js (from a CDN) for
 interactivity.
 
+- Colors come from the logo and are named in `tailwind.config.js`: `plum` (purples),
+  `gold` (accent, only on dark plum) and `mist` (pale lavender backgrounds). Use these
+  instead of Tailwind's gray, indigo, green or blue for backgrounds and accents.
 - `pages/` - Home, Services, Resources, Events. URLs come from each `permalink`.
 - `404.html` - not-found page. Its permalink must stay `/404.html`.
 - `_layouts/layout.html` - shared page shell.
@@ -53,6 +56,11 @@ After using any new Tailwind class, run `jekyll build`, then `npm run build:css`
 edit it by hand.
 
 Check changes at both desktop and phone widths.
+
+## Redesign in progress
+
+The redesign goes in small steps, one pull request each: colors first, then layout.
+Don't overhaul a whole page at once. The logo must not change.
 
 ## Publishing
 
